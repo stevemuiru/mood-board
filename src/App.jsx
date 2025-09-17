@@ -1,4 +1,6 @@
 import React from 'react'
+import './App.css'
+
 
 export function MoodBoardItem({color, image, description}) {
 
@@ -15,9 +17,9 @@ export default function MoodBoard() {
     <div>
       <h1 className="mood-board-heading">Destination Mood Board</h1>
       <div className="mood-board">
-       <MoodBoardItem color="red" image='https://cdn.freecodecamp.org/curriculum/labs/pathway.jpg' description='Paris'/>
-       <MoodBoardItem  color="blue" image='https://cdn.freecodecamp.org/curriculum/labs/shore.jpg' description='A dog'/>
-       <MoodBoardItem  color="black" image='https://cdn.freecodecamp.org/curriculum/labs/ship.jpg' description='Summer'/> 
+       <MoodBoardItem color="oklch(52.5% 0.223 3.958)" image='https://cdn.freecodecamp.org/curriculum/labs/pathway.jpg' description='Brazil'/>
+       <MoodBoardItem  color="oklch(21% 0.006 285.885)" image='https://cdn.freecodecamp.org/curriculum/labs/shore.jpg' description='South Coast'/>
+       <MoodBoardItem  color="oklch(42.4% 0.199 265.638)" image='https://cdn.freecodecamp.org/curriculum/labs/ship.jpg' description='Tampa Bay'/> 
       </div>
     </div>
   )
